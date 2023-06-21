@@ -104,46 +104,6 @@ You should see an output like this:
 
 12. If you're shown a prompt asking `Do you want to create a FastCGI application for this executable?`, click **Yes**
 
-# Install Composer (optional)
-Composer is a PHP dependency manager used by the Inventory Booking System. You only need to install Composer if you plan on modifying the Inventory Booking System's code.
-
-<details>
-
-<summary>View Composer install instructions</summary>
-
-1. Download and run the [Composer](https://getcomposer.org/download/) Windows setup file
-
-2. In the **Select Setup Install Mode** window, click **Install for all users**
-
-3. In the **Composer Setup** window, on the **Installation Options** page, click **Next**
-
-4. On the **Settings Check** page, select your installation of PHP from the dropdown menu.
-
-    If your PHP installation is not listed, ensure that [PHP is in your PATH environment variable](#download-and-install-php), then exit and restart the Composer installer.
-
-    Click **Next**
-
-5. On the **Proxy Settings** page, if your server is behind a proxy, check **Use a proxy server to connect to the internet** and enter your proxy's url, e.g. `http://10.0.0.1:8080`. Click **Next**
-
-6. On the **Ready to Install** page, click **Install**
-
-    If the install fails with the below error, follow the [[Install Composer behind a Proxy|Install Composer behind a Proxy]] guide, then click **Retry**:
-
-```
-The Composer installer script was not successful [exit code 1].
-
-OpenSSL failed with a 'certificate verify failed' error. This indicates a problem with the Certificate Authority file(s) on your system, which either cannot be found or may be out of date.
-
-Script Output:
-The "https://getcomposer.org/versions" file could not be downloaded: SSL operation failed with code 1. OpenSSL Error messages:
-error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
-Failed to open stream: Cannot connect to HTTPS server through proxy
-```
-
-7. On the **Information** page, click **Next**, then **Finish**
-
-</details>
-
 # Install MySQL
 
 The Inventory Booking System has been tested with MySQL 8, which this guide 
