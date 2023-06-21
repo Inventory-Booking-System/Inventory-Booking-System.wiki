@@ -1,4 +1,16 @@
-If your server requires a proxy to access the internet, you may need to configure PHP to use your proxy's CA certificate in order to download Composer dependencies.
+If your Composer install fails with the following error, and your computer needs a proxy to access the internet, you need to configure PHP to use your proxy's CA certificate.
+
+```
+The Composer installer script was not successful [exit code 1].
+
+OpenSSL failed with a 'certificate verify failed' error. This indicates a problem with the Certificate Authority file(s) on your system, which either cannot be found or may be out of date.
+
+Script Output:
+The "https://getcomposer.org/versions" file could not be downloaded: SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+Failed to open stream: Cannot connect to HTTPS server through proxy
+```
+
 
 To do this, you need to prepare a CA certificate bundle in PEM format, with your proxy's CA certificate added. 
 
