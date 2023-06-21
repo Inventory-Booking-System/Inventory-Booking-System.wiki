@@ -5,7 +5,7 @@ If you see an error that reads:
 ```
 PHP Fatal error:  Uncaught ErrorException: file_put_contents(C:\inetpub\inventory-booking-system\storage\framework\views/e7f509c7f6899f53d0181e35a36cd8077faaf6ce.php): Failed to open stream: Permission denied in C:\inetpub\inventory-booking-system\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php:190
 ```
-Check that your `inventory-booking-system` folder has the [correct permissions](#set-folder-permissions) set.
+Check that your `inventory-booking-system` folder has the [[correct permissions|Setup with IIS#set-folder-permissions]] set.
 
 # Please provide a valid cache path
 
