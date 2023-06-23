@@ -18,14 +18,14 @@
 
 ![Create Loan Model](https://github.com/Dragnogd/Inventory-Booking-System/assets/6664974/8f731969-62a7-4b6d-870a-0722f9c82def)
 
-* Start Date/End Date: From here you can specify the duration of the booking. This is also used to decide when an overdue email is sent to the user
+* **Start Date/End Date:** From here you can specify the duration of the booking. This is also used to decide when an overdue email is sent to the user
 
-* User: Select the user you are creating the booking on behalf of
+* **User:** Select the user you are creating the booking on behalf of
 
-* Equipment: This will list all assets that are currently avaliable for booking out. This will take into accounts bookings that are already in the system as well as overdue bookings which have not been returned. It will blocked out any assets being used for a setup
+* **Equipment:** This will list all assets that are currently avaliable for booking out. This will take into accounts bookings that are already in the system as well as overdue bookings which have not been returned. It will blocked out any assets being used for a setup
 
-* Booking Type: Here you can select whether the booking starts right away or whether it's for a future collection
+* **Booking Type:** Here you can select whether the booking starts right away or whether it's for a future collection
 
-* Shopping Cart: On the right hand side is the shopping cart. This will list all assets that have been included in the loan being created. If you make a mistake adding an asset, you can use the bin icon to remove it from the booking.
+* **Shopping Cart:** On the right hand side is the shopping cart. This will list all assets that have been included in the loan being created. If you make a mistake adding an asset, you can use the bin icon to remove it from the booking.
 
-* Save: Once the loan is fully filled out, press the save button to create the booking. This will generate and send an email to the user.
+* **Save:** Once the loan is fully filled out, press the save button to create the booking. This will generate and send an email to the user.
