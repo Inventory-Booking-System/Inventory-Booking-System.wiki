@@ -7,4 +7,5 @@
     * Install Steps
         * [[Install PHP]]
         * [[Install and Configure MySQL]]
+        * [[Install Composer behind a Proxy]]
 * [[Troubleshooting|Troubleshooting common errors]]
