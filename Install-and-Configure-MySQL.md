@@ -6,6 +6,8 @@ separate server if you wish.
 
 We'll install the MySQL server and the command line shell to create and set user permissions.
 
+## To install MySQL 8 on Windows
+
 1. Download and run the [MySQL 8 Installer](https://dev.mysql.com/downloads/installer/)
 
 2. On the **Choosing a Setup Type** page, select **Custom**, and click **Next**  
