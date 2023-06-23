@@ -1,4 +1,4 @@
-# Loans
+# Overview
 
 * Create a list of bookable assets between two time periods, either over part of the day or multiple days. Loans can be booked in advance or done when equipment is collected.
 
