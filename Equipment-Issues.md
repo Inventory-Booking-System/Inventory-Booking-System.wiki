@@ -6,7 +6,7 @@
 
 * This the the overview of all equipment issues currently in the inventory booking system.
 
-![Create Equipment Issues Model](https://github.com/Dragnogd/Inventory-Booking-System/assets/6664974/96ea3d9e-56bd-4720-a2cb-86c1db4f45ee)
+![Equipment Issues Table](https://github.com/Dragnogd/Inventory-Booking-System/assets/6664974/ba27e5ff-f18d-45b6-bd3d-26b67e61c9c9)
 
 ## Creating a new equipment issues
 
