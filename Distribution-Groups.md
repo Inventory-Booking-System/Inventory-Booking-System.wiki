@@ -16,6 +16,6 @@ TODO: Picture of Distribution Groups Dashboard
 
 * **Name:** A name for the Distribution Group to easily identify it.
 
-* **Users** From here you can select all the users that would you like to be part of the distribution group
+* **Users** From here you can select all the users that would you like to be part of the distribution group. Note: users are populated directly from the Users module.
 
 * **Save:** Once the distribution group is fully filled out, press the save button to create.
