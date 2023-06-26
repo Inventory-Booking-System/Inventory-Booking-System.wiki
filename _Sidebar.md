@@ -7,6 +7,7 @@
     * [[Incidents]]
     * [[Assets]]
     * [[Distribution Groups]]
+    * [[Location]]
     * [[Equipment Issues]]
     * [[Settings]]
 * Install Guides
