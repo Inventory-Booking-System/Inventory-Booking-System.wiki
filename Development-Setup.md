@@ -56,6 +56,70 @@ Composer is a PHP dependency manager used by the Inventory Booking System.
 
 7. On the **Information** page, click **Next**, then **Finish**
 
+8. To verify your installation, open a new PowerShell window and enter `composer -V`
+
+    If successful, you should see an output like this:
+    ```ps
+    PS C:\Windows\System32\WindowsPowerShell\v1.0> composer -V
+    Composer version 2.5.1 2022-12-22 15:33:54
+    ```
+
+## Install Composer dependencies
+
+1. Open a new PowerShell window and `cd` to your Inventory Booking System root directory
+
+2. Run `composer install`
+
+# Install Node.js & NPM
+Node.js is used to build the JavaScript used by the web interface.
+
+1. Download and run the latest **Node.js 18 LTS** installer from the [Node.js download page](https://nodejs.org/en/download)
+
+    This will install both Node.js and NPM
+
+2. To verify your installation, open a new PowerShell window and enter `node -v`, then `npm -v`
+
+    If successful, you should see an output like this:
+    ```ps
+    PS C:\Windows\System32\WindowsPowerShell\v1.0> node -v
+    v18.12.0
+    PS C:\Windows\System32\WindowsPowerShell\v1.0> npm -v
+    8.19.2
+    ```
+
+<details>
+<summary>Proxy configuration guide</summary>
+
+## NPM Proxy Configuration
+
+Add your proxy address to your `~/.npmrc` config file:
+```ini
+proxy=http://username:password@host:port        # proxy address for http connections
+https-proxy=http://username:password@host:port  # proxy address for https connections
+```
+Note the https-proxy uses `http` as the protocol.
+
+<br>
+
+If your proxy uses a self-signed certificate, you may need to configure NPM to
+trust your certificate authority.
+
+1. Follow the [[Create a CA Bundle]] guide
+
+2. Add the following directive to your `~/.npmrc` config file:
+
+    ```ini
+    cafile=/path/to/cert.pem
+    ```
+
+</details>
+
+## Install Node.js dependencies
+
+1. Open a new PowerShell window and `cd` to your Inventory Booking System root directory
+
+2. Run `npm install`
+
 # Install MySQL
 
 Follow the [[Install and Configure MySQL]] guide to install MySQL and secure access to it.
