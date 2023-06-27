@@ -17,4 +17,5 @@
         * [[Install PHP]]
         * [[Install and Configure MySQL]]
         * [[Install Composer behind a Proxy]]
+        * [[Create a CA Bundle]]
 * [[Troubleshooting|Troubleshooting common errors]]
