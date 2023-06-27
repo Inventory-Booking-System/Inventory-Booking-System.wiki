@@ -14,38 +14,9 @@ Failed to open stream: Cannot connect to HTTPS server through proxy
 
 To do this, you need to prepare a CA certificate bundle in PEM format, with your proxy's CA certificate added. 
 
-# Obtain your CA certificate
+# Create a Certificate Authority Bundle
 
-## Windows
-If your server already has the root certificate installed:
-
-1. Select **Run** from the **Start** menu, and then enter `certlm.msc`
-2. Under **Certificates - Local Computer**, expand **Trusted Root Certification Authorities** and select **Certificates**
-3. Search for your proxy's certificate, and double click it
-3. Open the **Details** tab, click **Copy to File...** then **Next**
-4. Select **Base-64 encoded X.509 (.CER)** then **Next**
-5. Select a destination file name, and click **Next** then **Finish**
-
-# Prepare your CA certificate bundle
-We'll add our certificate to Mozilla's bundle so that other CAs are still trusted by PHP.
-
-1. Download the [Mozilla CA certificate bundle](https://curl.se/docs/caextract.html)
-2. Following the format of the other certificates, add a comment with a friendly name for the certificate
-3. Open your CA certificate file and paste the contents at the bottom of the Mozilla bundle
-
-Your bundle file should now look like this:
-
-```
-[...]
-SGVsbG8sIGRpZG4ndCBleHBlY3QgeW91IHRvIGJlIGhlcmU=
------END CERTIFICATE-----
-
-My Proxy CA
-====================================
------BEGIN CERTIFICATE-----
-VGhpcyBpc24ndCBhIHJlYWwgY2VydGlmaWNhdGUuIFlvdSdsbCBuZWVkIHlvdXIgb3duIQ
-[...]
-```
+Follow the [[Create a CA Bundle]] guide to create a Certificate Authority bundle that includes your proxy's certificate authority.
 
 # Add your bundle to PHP
 
