@@ -16,6 +16,7 @@
     * Install Steps
         * [[Install PHP]]
         * [[Install and Configure MySQL]]
+        * [[Create Scheduled Tasks]]
         * [[Install Composer behind a Proxy]]
         * [[Create a CA Bundle]]
 * [[Troubleshooting|Troubleshooting common errors]]

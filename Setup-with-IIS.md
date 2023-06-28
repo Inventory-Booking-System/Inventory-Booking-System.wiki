@@ -193,3 +193,8 @@ that points to your server
 
     Click **Install**
     
+# Create Scheduled Tasks
+
+Tasks such as sending emails use background jobs to run.
+
+Follow the [[Create Scheduled Tasks]] guide to create the background jobs
