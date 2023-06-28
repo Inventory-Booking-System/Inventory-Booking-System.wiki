@@ -3,7 +3,7 @@ In this guide we will prepare our environment for development and testing.
 # Clone the Repo
 
 ```bash
-git clone git@github.com:Dragnogd/Inventory-Booking-System.git
+git clone git@github.com:Inventory-Booking-System/Inventory-Booking-System.git
 ```
 
 # Install a Web Server
