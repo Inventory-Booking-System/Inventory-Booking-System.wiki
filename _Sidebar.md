@@ -9,7 +9,6 @@
     * [[Distribution Groups]]
     * [[Location]]
     * [[Equipment Issues]]
-    * [[Settings]]
 * Install Guides
     * [[Setup with IIS]]
     * [[Development Setup]]
