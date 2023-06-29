@@ -20,9 +20,9 @@ some of the configuration detailed in this guide.
 
 5. On the **Server Selection** page, select **Select a server from the server pool**, select your server, and click **Next**
 
-6. On the **Server Roles** page, check **Web Server (IIS)**
+6. On the **Server Roles** page, click the **Web Server (IIS)** box to enable the default subset of features
 
-7. Expand **Web Server (IIS)**, expand **Web Server**, expand **Application Development**, check **CGI**, and click **Next**
+7. Expand **Web Server (IIS)**, expand **Web Server**, expand **Application Development**, tick the **CGI** box, and click **Next**
 
 8. On the **Features** page, click **Next**
 
@@ -38,9 +38,9 @@ some of the configuration detailed in this guide.
 
 1. Open **Turn Windows features on or off** from the **Start** menu
 
-2. Check **Internet Information Services**
+2. Click the box for **Internet Information Services** to enable the default subset of features
 
-3. Expand **Internet Information Services**, expand **World Wide Web Services**, expand **Application Development Features**, check **CGI**, and click **OK**
+3. Expand **Internet Information Services**, expand **World Wide Web Services**, expand **Application Development Features**, tick the **CGI** box, and click **OK**
 
 4. To verify that IIS installed successfully, navigate to **http://localhost** in a web browser.  
 
@@ -116,7 +116,7 @@ passwords and user session tokens are sent to the server.
 
     Click **OK**
 
-7. In the **Permissions for inventory-booking-system** window, select **IIS_IUSRS** and check the **Allow** box for:
+7. In the **Permissions for inventory-booking-system** window, select **IIS_IUSRS** and tick the **Allow** box for:
 
     * Modify
     * Read & execute
