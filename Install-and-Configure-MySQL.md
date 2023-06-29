@@ -66,12 +66,34 @@ If the MySQL shell isn't already open, open a new PowerShell window and run `mys
 
     <pre class="sql">CREATE USER 'inventory_booking_system'@'<b><u>host</u></b>' IDENTIFIED WITH mysql_native_password BY '<b><u>password</u></b>';</pre>
 
-4. Create a new database for the Inventory Booking System with this command:
+4. To verify your user was created successfully, run this query:
+
+    ```sql
+    SELECT user, host FROM mysql.user;
+    ```
+
+    In the output, double check the username and host are correct:
+
+    ```sql
+    mysql> SELECT user, host FROM mysql.user;
+    +--------------------------+-----------+
+    | user                     | host      |
+    +--------------------------+-----------+
+    | inventory_booking_system | 127.0.0.1 |  <-- our newly created user
+    | mysql.infoschema         | localhost |
+    | mysql.session            | localhost |
+    | mysql.sys                | localhost |
+    | root                     | localhost |
+    +--------------------------+-----------+
+    5 rows in set (0.00 sec)
+    ```
+
+5. Create a new database for the Inventory Booking System with this command:
 
     ```sql
     CREATE DATABASE inventory_booking_system;
     ```
 
-5. Grant our newly created user permissions to access the database, changing **host** to your web server's IP or host:
+6. Grant our newly created user permissions to access the database, changing **host** to your web server's IP or host:
 
     <pre>GRANT ALL PRIVILEGES ON inventory_booking_system.* TO 'inventory_booking_system'@'<b><u>host</u></b>';</pre>
