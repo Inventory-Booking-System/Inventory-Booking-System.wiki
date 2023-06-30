@@ -30,3 +30,7 @@ The logs can be found in `<Your Inventory Booking System dir>\storage\logs\larav
 Ensure you have a `.env` file in your Inventory Booking System directory, and that it has a valid `APP_KEY` directive.
 
 You can copy the [example .env file](https://github.com/Dragnogd/Inventory-Booking-System/blob/main/.env.template) into your folder.
+
+# The php.ini file cannot be found. Make sure PHP is correctly registered with IIS.
+
+Navigate to your PHP directory, make a copy of the `php.ini-development` file, and name it `php.ini`.

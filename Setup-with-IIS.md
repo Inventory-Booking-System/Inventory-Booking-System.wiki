@@ -58,25 +58,32 @@ Follow the [[Install PHP]] guide.
 
 2. Open **Internet Information Services (IIS) Manager** from the **Start Menu**
 
-3. Expand the hostname of your server in the **Connections** pane, then double click **Handler Mappings**
+3. In the **Connections** pane, select your server hostname and double click **PHP Manager**
 
-4. In the **Actions** pane, click **Add Module Mapping**
+4. On the **PHP Manager** page, click **Register new PHP version**
 
-5. In **Request path**, type `*.php`
+5. In the **Register new PHP version** window, enter the full path to `php-cgi.exe`, e.g. `C:\PHP\8.1\php-cgi.exe`,
+and click **OK**
 
-6. In the **Module** dropdown, select **FastCgiModule**
+6. On the **PHP Manager** page, under **PHP Extensions**, click **Enable or disable an extension**
 
-7. In **Executable**, type the full path to `php-cgi.exe`, e.g. `C:\PHP\8.1\php-cgi.exe`
+7. Enable the following extensions:
 
-8. In **Name**, type a name for the mapping, e.g. `PHP-8.1 FastCGI`
+    * php_fileinfo.dll
+    * php_pdo_mysql.dll
+    * php_mysqli.dll
 
-9. Click **Request Restrictions...**
+8. Select the hostname of your server in the **Connections** pane, then double click **Handler Mappings**
 
-10. In the **Request Restrictions** window, select the **Verbs** tab, click **All verbs**, and then click **OK**
+9. Double click the entry for your PHP version, e.g. `php-8.1.20`
 
-11. In the **Add Module Mapping** window, click **OK**
+10. Click **Request Restrictions...**
 
-12. If you're shown a prompt asking `Do you want to create a FastCGI application for this executable?`, click **Yes**
+11. In the **Request Restrictions** window, select the **Verbs** tab, click **All verbs**, and then click **OK**
+
+12. In the **Add Module Mapping** window, click **OK**
+
+13. If you're shown a prompt asking `Do you want to create a FastCGI application for this executable?`, click **Yes**
 
 # Install MySQL
 
@@ -128,7 +135,7 @@ passwords and user session tokens are sent to the server.
 
 8. In the **inventory-booking-system Properties** window, click **OK**
 
-## Add to IIS
+## Add Inventory Booking System to IIS
 
 3. Open **Internet Information Services (IIS) Manager** from the **Start Menu**
 
@@ -146,16 +153,6 @@ passwords and user session tokens are sent to the server.
 that points to your server
 
 9. Click **OK**
-
-10. In the **Connections** pane, expand **Sites**, select `Inventory Booking System` and double click **PHP Manager**
-
-11. Under **PHP Extensions**, click **Enable or disable an extension**
-
-12. Enable the following extensions:
-
-    * php_fileinfo.dll
-    * php_pdo_mysql.dll
-    * php_mysqli.dll
 
 ## Configure Inventory Booking System
 
