@@ -34,3 +34,7 @@ You can copy the [example .env file](https://github.com/Dragnogd/Inventory-Booki
 # The php.ini file cannot be found. Make sure PHP is correctly registered with IIS.
 
 Navigate to your PHP directory, make a copy of the `php.ini-development` file, and name it `php.ini`.
+
+# Editing an item does nothing or displays "An unknown error has occurred"
+
+Check that the PUT verb is set correctly in the [[IIS Handler Mappings|Setup-with-IIS#add-php-to-iis]].
