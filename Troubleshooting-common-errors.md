@@ -37,4 +37,4 @@ Navigate to your PHP directory, make a copy of the `php.ini-development` file, a
 
 # Editing an item does nothing or displays "An unknown error has occurred"
 
-Check that the PUT verb is set correctly in the [[IIS Handler Mappings|Setup-with-IIS#add-php-to-iis]].
+Check that the **PUT verb** is set correctly in the [[IIS Handler Mappings|Setup-with-IIS#add-php-to-iis]].
